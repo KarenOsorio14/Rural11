@@ -1,4 +1,4 @@
-# Ruta11
+# Rural 11
 
 PWA educativa para preparar las Ciencias Sociales del ICFES Saber 11. Incluye una ruta de
 aprendizaje por temas, cuestionarios con lecturas, práctica libre y simulacros completos.
